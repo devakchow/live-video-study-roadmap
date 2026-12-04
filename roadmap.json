@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-04T17:51:04Z",
+          "note": "Dataset access paperwork is in progress. The pilot is waiting for approval.",
+          "task": "Confirm the dataset and its eligible groups"
+        },
+        {
           "date": "2026-12-04T16:55:00Z",
           "note": "Two independent checks confirmed the dataset inventory. Access and source lineage must clear before the pilot can begin.",
           "task": "Confirm the dataset and its eligible groups"
@@ -222,6 +227,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-04T16:55:00Z",
+  "updated": "2026-12-04T17:51:04Z",
   "current": "pilot"
 }
