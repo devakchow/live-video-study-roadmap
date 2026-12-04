@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Milestones, technical checks, and updates for a study of deepfake warnings in video calls.">
+  <meta name="theme-color" content="#173833">
+  <title>Deepfakes in video calls · Research roadmap</title>
+  <link rel="preload" href="fonts/hedvig-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="roadmap.css">
+  <script src="roadmap.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#milestones">Skip to milestones</a>
+  <header class="masthead">
+    <div class="wrap">
+      <p class="publication">Research roadmap <span aria-hidden="true">/</span> CACM</p>
+      <h1 id="study-title">Deepfakes in video calls</h1>
+      <p class="deck" id="study-description">Can a detector warn participants in time?</p>
+      <div class="now" id="progress" hidden>
+        <a class="current" id="current" href="#milestones"></a>
+        <span class="overview-count" id="overview-count"></span>
+        <time id="last-updated"></time>
+      </div>
+    </div>
+  </header>
+  <main class="wrap content" id="milestones">
+    <h2>Milestones</h2>
+    <div class="filters" role="group" aria-label="Filter milestone list" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All phases</button>
+      <button type="button" data-filter="current" aria-pressed="false">Current</button>
+      <button type="button" data-filter="done" aria-pressed="false">Completed</button>
+    </div>
+    <p class="message" id="status-message" role="status">Loading milestones…</p>
+    <div id="phase-list"></div>
+    <noscript><p><a href="roadmap.json">Read the roadmap data</a></p></noscript>
+  </main>
+  <footer class="wrap">
+    <a href="#milestones">Back to milestones</a>
+  </footer>
+</body>
+</html>

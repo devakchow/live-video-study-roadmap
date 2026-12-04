@@ -1,0 +1,191 @@
+{
+  "title": "Deepfakes in video calls",
+  "description": "A research roadmap for evaluating whether deepfake detectors can warn participants in time.",
+  "phases": [
+    {
+      "id": "research",
+      "title": "Prepare the study",
+      "summary": "Read the closest studies, choose the comparison, and plan the CACM article.",
+      "writing": "Frame the question, summarize the prior work, and outline the broader impact.",
+      "state": "active",
+      "tasks": [
+        {
+          "id": "vault",
+          "title": "Set up the research vault",
+          "owner": "Research team",
+          "state": "done"
+        },
+        {
+          "id": "prior-art",
+          "title": "Review the closest detector, transport, and evaluation papers",
+          "owner": "Research team",
+          "state": "active"
+        },
+        {
+          "id": "venue",
+          "title": "Review CACM guidelines and published articles",
+          "owner": "Writing team",
+          "state": "done"
+        },
+        {
+          "id": "protocol",
+          "title": "Review the protocol, manuscript outline, and compute plan",
+          "owner": "Research team",
+          "state": "active"
+        }
+      ],
+      "activity": [
+        {
+          "date": "2026-12-04T16:16:00Z",
+          "note": "Drafted the paired evaluation and warning-time protocol.",
+          "task": "Review the protocol, manuscript outline, and compute plan"
+        },
+        {
+          "date": "2026-12-04T16:14:00Z",
+          "note": "Verified the Research and Advances route and reviewed six published CACM articles.",
+          "task": "Review CACM guidelines and published articles"
+        },
+        {
+          "date": "2026-12-04T16:01:14Z",
+          "note": "Began full-paper review of live detection, conferencing datasets, and evaluation methods.",
+          "task": "Review the closest detector, transport, and evaluation papers"
+        },
+        {
+          "date": "2026-12-04T15:59:04Z",
+          "note": "Set up a searchable research vault and a reproducible installation.",
+          "task": "Set up the research vault"
+        }
+      ]
+    },
+    {
+      "id": "pilot",
+      "title": "Build and pilot the evaluation",
+      "summary": "Confirm dataset access and detector compatibility. Test that the replay clock measures when warnings arrive.",
+      "writing": "Draft the experimental setup and the diagram that explains where delay comes from.",
+      "state": "waiting",
+      "tasks": [
+        {
+          "id": "assets",
+          "title": "Verify dataset terms, source groupings, and checkpoint access",
+          "owner": "Research team",
+          "state": "pending"
+        },
+        {
+          "id": "harness",
+          "title": "Implement full recording, causal prefix, and paced replay modes",
+          "owner": "Research team",
+          "state": "pending"
+        },
+        {
+          "id": "timing",
+          "title": "Verify stable timing, score direction, and failure logging on development clips",
+          "owner": "Research team",
+          "state": "pending"
+        },
+        {
+          "id": "freeze",
+          "title": "Freeze the held-out split, warning policy, and analysis plan",
+          "owner": "Research team",
+          "state": "pending"
+        }
+      ],
+      "activity": []
+    },
+    {
+      "id": "evaluate",
+      "title": "Run the held-out study",
+      "summary": "Measure detection, false alarms, warning delay, and missing results using the same clips across methods.",
+      "writing": "Finalize Methods from the frozen configuration and prepare figure templates.",
+      "state": "waiting",
+      "tasks": [
+        {
+          "id": "paired-eval",
+          "title": "Run paired full-recording, prefix, and paced-replay evaluations",
+          "owner": "Research team",
+          "state": "pending"
+        },
+        {
+          "id": "quality-eval",
+          "title": "Measure the effects of video quality and preprocessing",
+          "owner": "Research team",
+          "state": "pending"
+        },
+        {
+          "id": "reconcile",
+          "title": "Reconcile every run and audit incomplete outputs",
+          "owner": "Research team",
+          "state": "pending"
+        }
+      ],
+      "activity": []
+    },
+    {
+      "id": "analyze",
+      "title": "Analyze the evidence",
+      "summary": "Compare detector rankings at fixed deadlines and estimate the uncertainty around the differences.",
+      "writing": "Write Results and Limitations with the verified figures and their denominators.",
+      "state": "waiting",
+      "tasks": [
+        {
+          "id": "metrics",
+          "title": "Compute warning curves, coverage, and paired intervals",
+          "owner": "Research team",
+          "state": "pending"
+        },
+        {
+          "id": "audit",
+          "title": "Check results, denominators, and figure reproducibility",
+          "owner": "Research team",
+          "state": "pending"
+        }
+      ],
+      "activity": []
+    },
+    {
+      "id": "write",
+      "title": "Write and review the manuscript",
+      "summary": "Explain what the findings mean for people building or using video-call warnings.",
+      "writing": "Complete the discussion, conclusion, abstract, and key findings after reviewing the evidence.",
+      "state": "waiting",
+      "tasks": [
+        {
+          "id": "discussion",
+          "title": "Draft the broader impact and results-grounded conclusion",
+          "owner": "Writing team",
+          "state": "pending"
+        },
+        {
+          "id": "manuscript",
+          "title": "Review the manuscript for claim accuracy, editorial fit, and accessibility",
+          "owner": "Writing team",
+          "state": "pending"
+        }
+      ],
+      "activity": []
+    },
+    {
+      "id": "publish",
+      "title": "Submit to CACM",
+      "summary": "Prepare the Research and Advances submission and track editorial decisions.",
+      "writing": "Finalize the author-approved submission and any requested revisions.",
+      "state": "waiting",
+      "tasks": [
+        {
+          "id": "submission",
+          "title": "Complete author review and submit the manuscript",
+          "owner": "Writing team",
+          "state": "pending"
+        },
+        {
+          "id": "publication",
+          "title": "Track review and record the publication DOI if accepted",
+          "owner": "Writing team",
+          "state": "pending"
+        }
+      ],
+      "activity": []
+    }
+  ],
+  "updated": "2026-12-04T16:16:00Z",
+  "current": "research"
+}
