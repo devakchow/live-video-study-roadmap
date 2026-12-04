@@ -108,6 +108,21 @@
       ],
       "activity": [
         {
+          "date": "2026-12-04T22:35:40Z",
+          "note": "Verified public checkpoint bytes and found that one release has weights for a different configuration. Compatibility checks are in progress.",
+          "task": "Verify detector artifacts and score contracts"
+        },
+        {
+          "date": "2026-12-04T22:35:40Z",
+          "note": "An independent check verified replay timing and deadline handling with generated video and stub scores. The real-video pilot is pending.",
+          "task": "Build and run the live-paced development pilot"
+        },
+        {
+          "date": "2026-12-04T22:35:40Z",
+          "note": "Cross-checked deadline counts, false-alert rates, and missing-score coverage on fabricated outcomes.",
+          "task": "Freeze the held-out split, warning policy, and analysis plan"
+        },
+        {
           "date": "2026-12-04T17:51:04Z",
           "note": "Dataset access paperwork is in progress. The pilot is waiting for approval.",
           "task": "Confirm the dataset and its eligible groups"
@@ -227,6 +242,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-04T17:51:04Z",
+  "updated": "2026-12-04T22:35:40Z",
   "current": "pilot"
 }
