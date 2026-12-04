@@ -108,6 +108,16 @@
       ],
       "activity": [
         {
+          "date": "2026-12-04T23:24:01Z",
+          "note": "DeepSpeak remains the paired webcam cohort pending access. The alternatives review is complete and the public VCD2 genuine-video inventory was independently reconciled.",
+          "task": "Confirm the dataset and its eligible groups"
+        },
+        {
+          "date": "2026-12-04T23:24:01Z",
+          "note": "Verified GenD on a synthetic CPU input and submitted the A100 fixture. The temporal checkpoint and labeled development checks are open.",
+          "task": "Verify detector artifacts and score contracts"
+        },
+        {
           "date": "2026-12-04T23:12:02Z",
           "note": "The synthetic A100 job completed and the replay traces passed independent review. The approved real-video timing pilot is still pending.",
           "task": "Build and run the live-paced development pilot"
@@ -273,6 +283,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-04T23:12:02Z",
+  "updated": "2026-12-04T23:24:01Z",
   "current": "pilot"
 }
