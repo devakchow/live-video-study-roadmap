@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-04T23:34:23Z",
+          "note": "The VCF publisher supplied archive access and the download started. Archive integrity and paired source eligibility are pending. DeepSpeak access remains pending.",
+          "task": "Confirm the dataset and its eligible groups"
+        },
+        {
           "date": "2026-12-04T23:24:01Z",
           "note": "DeepSpeak remains the paired webcam cohort pending access. The alternatives review is complete and the public VCD2 genuine-video inventory was independently reconciled.",
           "task": "Confirm the dataset and its eligible groups"
@@ -283,6 +288,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-04T23:24:01Z",
+  "updated": "2026-12-04T23:34:23Z",
   "current": "pilot"
 }
