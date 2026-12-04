@@ -5,6 +5,7 @@ const states = {
   ready: "Ready to start", blocked: "Blocked", done: "Complete",
 };
 const dateOptions = { dateStyle: "medium", timeZone: "UTC" };
+const activityDateOptions = { ...dateOptions, timeStyle: "short" };
 const phaseList = document.getElementById("phase-list");
 const message = document.getElementById("status-message");
 const filterBar = document.querySelector(".filters");
@@ -19,8 +20,8 @@ function element(tag, text, className) {
   return node;
 }
 
-function dateText(instant) {
-  return new Intl.DateTimeFormat(undefined, dateOptions).format(new Date(instant));
+function dateText(instant, options = dateOptions) {
+  return new Intl.DateTimeFormat(undefined, options).format(new Date(instant));
 }
 
 function addLabel(list, task) {
@@ -54,7 +55,7 @@ function phaseElement(phase, open) {
     const activity = element("ol", null, "activity");
     phase.activity.forEach(update => {
       const entry = element("li");
-      const date = element("time", dateText(update.date));
+      const date = element("time", `${dateText(update.date, activityDateOptions)} UTC`);
       date.dateTime = update.date;
       const context = element("span", null, "detail-meta");
       context.append(date, ` · ${update.task}`);

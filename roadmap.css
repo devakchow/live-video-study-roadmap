@@ -48,15 +48,6 @@ button { font: inherit; }
   border-bottom: 5px solid var(--accent);
 }
 
-.publication {
-  color: var(--light-text);
-  font-size: .875rem;
-  letter-spacing: .1em;
-  margin: 0;
-  text-transform: uppercase;
-}
-
-.publication span { color: var(--accent); margin-inline: .24em; }
 h1, h2, .phase-title { font-family: "Hedvig Serif", Georgia, serif; font-weight: 400; }
 h1 {
   margin: 1.8rem auto .75rem;

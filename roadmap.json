@@ -7,7 +7,7 @@
       "title": "Prepare the study",
       "summary": "Read the closest studies, choose the comparison, and plan the CACM article.",
       "writing": "Frame the question, summarize the prior work, and outline the broader impact.",
-      "state": "active",
+      "state": "done",
       "tasks": [
         {
           "id": "vault",
@@ -33,11 +33,16 @@
           "id": "protocol",
           "title": "Review the protocol, manuscript outline, and compute plan",
           "owner": "Research team",
-          "state": "active",
+          "state": "done",
           "check": "Specify what can be written now and what needs measured results; keep the pilot separate from held-out evaluation."
         }
       ],
       "activity": [
+        {
+          "date": "2026-12-04T16:33:24Z",
+          "note": "Reviewed the pre-study protocol, dataset and checkpoint shortlist, compute plan, and writing handoff. The development pilot is ready to begin.",
+          "task": "Review the protocol, manuscript outline, and compute plan"
+        },
         {
           "date": "2026-12-04T16:26:21Z",
           "note": "Completed the full-text literature review and mapped how earlier studies measure warning delay, accuracy, and robustness.",
@@ -70,7 +75,7 @@
       "title": "Build and pilot the evaluation",
       "summary": "Confirm dataset access and detector compatibility. Test that the replay clock measures when warnings arrive.",
       "writing": "Draft the experimental setup and the diagram that explains where delay comes from.",
-      "state": "waiting",
+      "state": "ready",
       "tasks": [
         {
           "id": "assets",
@@ -206,6 +211,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-04T16:26:21Z",
-  "current": "research"
+  "updated": "2026-12-04T16:33:24Z",
+  "current": "pilot"
 }
