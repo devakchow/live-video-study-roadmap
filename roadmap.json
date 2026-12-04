@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-04T23:12:02Z",
+          "note": "The synthetic A100 job completed and the replay traces passed independent review. The approved real-video timing pilot is still pending.",
+          "task": "Build and run the live-paced development pilot"
+        },
+        {
           "date": "2026-12-04T22:59:55Z",
           "note": "The conventional feature extractor passed independent synthetic checks. The temporal checkpoint still needs confirmation after a configuration and tensor mismatch.",
           "task": "Verify detector artifacts and score contracts"
@@ -268,6 +273,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-04T22:59:55Z",
+  "updated": "2026-12-04T23:12:02Z",
   "current": "pilot"
 }
