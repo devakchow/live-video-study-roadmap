@@ -75,28 +75,28 @@
       "title": "Build and pilot the evaluation",
       "summary": "Confirm dataset access and detector compatibility. Test that the replay clock measures when warnings arrive.",
       "writing": "Draft the experimental setup and the diagram that explains where delay comes from.",
-      "state": "ready",
+      "state": "blocked",
       "tasks": [
         {
           "id": "assets",
-          "title": "Verify dataset terms, source groupings, and checkpoint access",
+          "title": "Confirm the dataset and its eligible groups",
           "owner": "Research team",
-          "state": "pending",
-          "check": "Confirm source-video and identity lineage, clip duration from timestamps, exact checkpoint revision, and overlap with training data."
+          "state": "blocked",
+          "check": "Verify release rights, pairing, source and identity lineage, actual timestamps, and separate calibration and test groups."
         },
         {
           "id": "harness",
-          "title": "Implement full recording, causal prefix, and paced replay modes",
+          "title": "Verify detector artifacts and score contracts",
           "owner": "Research team",
           "state": "pending",
-          "check": "Use only arrived frames in causal modes; record inputs, decision ticks, missing faces, and queue behavior."
+          "check": "Confirm exact checkpoints, compatible inputs, intended score heads, and development-fixture behavior."
         },
         {
           "id": "timing",
-          "title": "Verify stable timing, score direction, and failure logging on development clips",
+          "title": "Build and run the live-paced development pilot",
           "owner": "Research team",
           "state": "pending",
-          "check": "Check planned and actual release times, last frame consumed, preprocessing, inference, and alert emission on one GPU platform."
+          "check": "Implement complete recordings, causal prefixes, and 1\u00d7 replay. Verify release timing, causal frame access, failure logging, and alert emission on one GPU platform."
         },
         {
           "id": "freeze",
@@ -106,7 +106,18 @@
           "check": "Verify an independent authentic calibration set, then lock the threshold rule, primary deadline, and source-grouped analysis."
         }
       ],
-      "activity": []
+      "activity": [
+        {
+          "date": "2026-12-04T16:55:00Z",
+          "note": "Two independent checks confirmed the dataset inventory. Access and source lineage must clear before the pilot can begin.",
+          "task": "Confirm the dataset and its eligible groups"
+        },
+        {
+          "date": "2026-12-04T16:55:00Z",
+          "note": "Verified a preferred GPU platform and a fallback. Live-paced tests begin after the dataset and model checks pass.",
+          "task": "Build and run the live-paced development pilot"
+        }
+      ]
     },
     {
       "id": "evaluate",
@@ -211,6 +222,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-04T16:33:24Z",
+  "updated": "2026-12-04T16:55:00Z",
   "current": "pilot"
 }
