@@ -108,6 +108,21 @@
       ],
       "activity": [
         {
+          "date": "2026-12-04T22:59:55Z",
+          "note": "The conventional feature extractor passed independent synthetic checks. The temporal checkpoint still needs confirmation after a configuration and tensor mismatch.",
+          "task": "Verify detector artifacts and score contracts"
+        },
+        {
+          "date": "2026-12-04T22:59:55Z",
+          "note": "Prepared the synthetic one-GPU preflight, verified its fail-closed behavior locally, and reached the authenticated cluster shell.",
+          "task": "Build and run the live-paced development pilot"
+        },
+        {
+          "date": "2026-12-04T22:59:55Z",
+          "note": "Verified authentic threshold calibration and paired uncertainty calculations on fabricated outcomes.",
+          "task": "Freeze the held-out split, warning policy, and analysis plan"
+        },
+        {
           "date": "2026-12-04T22:37:17Z",
           "note": "GenD loaded and returned two finite scores on a synthetic CPU input. The temporal detector and labeled fixture checks are pending.",
           "task": "Verify detector artifacts and score contracts"
@@ -221,7 +236,13 @@
           "check": "Match every central claim to the verified evidence; review captions, tables, limits, and the companion artifact."
         }
       ],
-      "activity": []
+      "activity": [
+        {
+          "date": "2026-12-04T22:59:55Z",
+          "note": "Drafted and independently reviewed the CACM introduction and planned methods.",
+          "task": "Review the manuscript for claim accuracy, editorial fit, and accessibility"
+        }
+      ]
     },
     {
       "id": "publish",
@@ -247,6 +268,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-04T22:37:17Z",
+  "updated": "2026-12-04T22:59:55Z",
   "current": "pilot"
 }
