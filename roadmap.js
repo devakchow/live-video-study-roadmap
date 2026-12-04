@@ -27,6 +27,7 @@ function addLabel(list, task) {
   const item = element("li");
   item.append(element("span", task.title));
   item.append(element("span", `${states[task.state]} · ${task.owner}`, "detail-meta"));
+  if (task.check) item.append(element("p", task.check, "task-check"));
   list.append(item);
 }
 

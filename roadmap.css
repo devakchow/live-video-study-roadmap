@@ -118,6 +118,7 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; margin: 0 0 1rem; lett
 .task-list li, .activity li { padding: .65rem .25rem; border-bottom: 1px solid var(--line); }
 .task-list li:first-child, .activity li:first-child { border-top: 1px solid var(--line); }
 .detail-meta { display: block; color: var(--muted); font-size: .875rem; }
+.task-check { color: var(--muted); }
 footer { color: var(--muted); font-size: .875rem; padding-block: 2rem 3rem; }
 
 @media (max-width: 36rem) {

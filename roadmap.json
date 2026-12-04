@@ -19,22 +19,30 @@
           "id": "prior-art",
           "title": "Review the closest detector, transport, and evaluation papers",
           "owner": "Research team",
-          "state": "active"
+          "state": "done",
+          "check": "Distinguish measured receiver warnings, fixed-frame comparisons, and papers with partial access."
         },
         {
           "id": "venue",
           "title": "Review CACM guidelines and published articles",
           "owner": "Writing team",
-          "state": "done"
+          "state": "done",
+          "check": "Record submission route, formatting, current policies, article structure, and representative figures."
         },
         {
           "id": "protocol",
           "title": "Review the protocol, manuscript outline, and compute plan",
           "owner": "Research team",
-          "state": "active"
+          "state": "active",
+          "check": "Specify what can be written now and what needs measured results; keep the pilot separate from held-out evaluation."
         }
       ],
       "activity": [
+        {
+          "date": "2026-12-04T16:26:21Z",
+          "note": "Completed the full-text literature review and mapped how earlier studies measure warning delay, accuracy, and robustness.",
+          "task": "Review the closest detector, transport, and evaluation papers"
+        },
         {
           "date": "2026-12-04T16:16:00Z",
           "note": "Drafted the paired evaluation and warning-time protocol.",
@@ -68,25 +76,29 @@
           "id": "assets",
           "title": "Verify dataset terms, source groupings, and checkpoint access",
           "owner": "Research team",
-          "state": "pending"
+          "state": "pending",
+          "check": "Confirm source-video and identity lineage, clip duration from timestamps, exact checkpoint revision, and overlap with training data."
         },
         {
           "id": "harness",
           "title": "Implement full recording, causal prefix, and paced replay modes",
           "owner": "Research team",
-          "state": "pending"
+          "state": "pending",
+          "check": "Use only arrived frames in causal modes; record inputs, decision ticks, missing faces, and queue behavior."
         },
         {
           "id": "timing",
           "title": "Verify stable timing, score direction, and failure logging on development clips",
           "owner": "Research team",
-          "state": "pending"
+          "state": "pending",
+          "check": "Check planned and actual release times, last frame consumed, preprocessing, inference, and alert emission on one GPU platform."
         },
         {
           "id": "freeze",
           "title": "Freeze the held-out split, warning policy, and analysis plan",
           "owner": "Research team",
-          "state": "pending"
+          "state": "pending",
+          "check": "Verify an independent authentic calibration set, then lock the threshold rule, primary deadline, and source-grouped analysis."
         }
       ],
       "activity": []
@@ -102,19 +114,22 @@
           "id": "paired-eval",
           "title": "Run paired full-recording, prefix, and paced-replay evaluations",
           "owner": "Research team",
-          "state": "pending"
+          "state": "pending",
+          "check": "Run the exact held-out group IDs in every model and condition, with unchanged settings and observed alert times."
         },
         {
           "id": "quality-eval",
           "title": "Measure the effects of video quality and preprocessing",
           "owner": "Research team",
-          "state": "pending"
+          "state": "pending",
+          "check": "Apply compression, resizing, and frame-rate changes independently to matched inputs; track crop and score coverage."
         },
         {
           "id": "reconcile",
           "title": "Reconcile every run and audit incomplete outputs",
           "owner": "Research team",
-          "state": "pending"
+          "state": "pending",
+          "check": "Retain failed and late attempts in the run manifest and distinguish those outcomes from a valid non-alert."
         }
       ],
       "activity": []
@@ -130,13 +145,15 @@
           "id": "metrics",
           "title": "Compute warning curves, coverage, and paired intervals",
           "owner": "Research team",
-          "state": "pending"
+          "state": "pending",
+          "check": "Report warnings and false alerts by deadline, no-score rates, conditional alert delay, and source-grouped uncertainty."
         },
         {
           "id": "audit",
           "title": "Check results, denominators, and figure reproducibility",
           "owner": "Research team",
-          "state": "pending"
+          "state": "pending",
+          "check": "Verify observed operating points and ensure each figure regenerates from the same frozen outcome table."
         }
       ],
       "activity": []
@@ -152,13 +169,15 @@
           "id": "discussion",
           "title": "Draft the broader impact and results-grounded conclusion",
           "owner": "Writing team",
-          "state": "pending"
+          "state": "pending",
+          "check": "Return to the opening decision. Connect the result and its limitations to actions platform teams and participants can take."
         },
         {
           "id": "manuscript",
           "title": "Review the manuscript for claim accuracy, editorial fit, and accessibility",
           "owner": "Writing team",
-          "state": "pending"
+          "state": "pending",
+          "check": "Match every central claim to the verified evidence; review captions, tables, limits, and the companion artifact."
         }
       ],
       "activity": []
@@ -174,7 +193,8 @@
           "id": "submission",
           "title": "Complete author review and submit the manuscript",
           "owner": "Writing team",
-          "state": "pending"
+          "state": "pending",
+          "check": "Recheck Research and Advances requirements, permissions and disclosure, obtain author approval, and submit through the venue portal."
         },
         {
           "id": "publication",
@@ -186,6 +206,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-04T16:16:00Z",
+  "updated": "2026-12-04T16:26:21Z",
   "current": "research"
 }
