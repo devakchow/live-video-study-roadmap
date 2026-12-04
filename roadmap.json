@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-04T22:37:17Z",
+          "note": "GenD loaded and returned two finite scores on a synthetic CPU input. The temporal detector and labeled fixture checks are pending.",
+          "task": "Verify detector artifacts and score contracts"
+        },
+        {
           "date": "2026-12-04T22:35:40Z",
           "note": "Verified public checkpoint bytes and found that one release has weights for a different configuration. Compatibility checks are in progress.",
           "task": "Verify detector artifacts and score contracts"
@@ -242,6 +247,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-04T22:35:40Z",
+  "updated": "2026-12-04T22:37:17Z",
   "current": "pilot"
 }
