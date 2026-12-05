@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-05T02:17:04Z",
+          "note": "The VCF archive passed independent verification. It contains 160 paired source groups and 40 reserved development clips passed decoding and timestamp checks. The main paired cohort still needs sufficient independent groups and a donor analysis.",
+          "task": "Confirm the dataset and its eligible groups"
+        },
+        {
           "date": "2026-12-04T23:34:23Z",
           "note": "The VCF publisher supplied archive access and the download started. Archive integrity and paired source eligibility are pending. DeepSpeak access remains pending.",
           "task": "Confirm the dataset and its eligible groups"
@@ -288,6 +293,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-04T23:34:23Z",
+  "updated": "2026-12-05T02:17:04Z",
   "current": "pilot"
 }
