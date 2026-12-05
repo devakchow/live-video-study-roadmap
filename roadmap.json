@@ -108,6 +108,16 @@
       ],
       "activity": [
         {
+          "date": "2026-12-05T12:59:41Z",
+          "note": "RealForensics produced a causal score on all 40 reserved clips at both tested sampling cadences. The final temporal adapter and detector comparison remain open.",
+          "task": "Verify detector artifacts and score contracts"
+        },
+        {
+          "date": "2026-12-05T12:59:41Z",
+          "note": "GenD passed the 40-clip development replay on the target A100. The review traced four matched cross-platform score differences to preprocessing. Calibration and evaluation will use the same pipeline.",
+          "task": "Build and run the live-paced development pilot"
+        },
+        {
           "date": "2026-12-05T12:14:14Z",
           "note": "GenD passed the synthetic A100 check. RealForensics passed a synthetic CPU check, and the conventional SVM fit succeeded on the reserved development clips. The final detector roster is still open.",
           "task": "Verify detector artifacts and score contracts"
@@ -303,6 +313,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-05T12:14:14Z",
+  "updated": "2026-12-05T12:59:41Z",
   "current": "pilot"
 }
