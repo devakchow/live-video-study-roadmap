@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-05T14:12:28Z",
+          "note": "The same-node GenD, RealForensics, and residual SVM panel is staged and queued for one Gilbreth A100. Pilot traces and independent timing verification are pending the allocation.",
+          "task": "Build and run the live-paced development pilot"
+        },
+        {
           "date": "2026-12-05T12:59:41Z",
           "note": "RealForensics produced a causal score on all 40 reserved clips at both tested sampling cadences. The final temporal adapter and detector comparison remain open.",
           "task": "Verify detector artifacts and score contracts"
@@ -313,6 +318,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-05T12:59:41Z",
+  "updated": "2026-12-05T14:12:28Z",
   "current": "pilot"
 }
