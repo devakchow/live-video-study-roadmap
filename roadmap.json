@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-05T15:27:58Z",
+          "note": "The VCF split and presentation times passed independent review. All 1,600 clips at the two audited quality settings cover the planned cutoffs. The main study still needs more independent recordings and verifiable source and donor grouping.",
+          "task": "Confirm the dataset and its eligible groups"
+        },
+        {
           "date": "2026-12-05T14:41:44Z",
           "note": "Independent review passed the same-node, three-detector development replay. All three produced a score by two seconds on all 40 reserved clips. Calibrated alert validation remains open.",
           "task": "Build and run the live-paced development pilot"
@@ -323,6 +328,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-05T14:41:44Z",
+  "updated": "2026-12-05T15:27:58Z",
   "current": "pilot"
 }
