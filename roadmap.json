@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-05T14:41:44Z",
+          "note": "Independent review passed the same-node, three-detector development replay. All three produced a score by two seconds on all 40 reserved clips. Calibrated alert validation remains open.",
+          "task": "Build and run the live-paced development pilot"
+        },
+        {
           "date": "2026-12-05T14:12:28Z",
           "note": "The same-node GenD, RealForensics, and residual SVM panel is staged and queued for one Gilbreth A100. Pilot traces and independent timing verification are pending the allocation.",
           "task": "Build and run the live-paced development pilot"
@@ -318,6 +323,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-05T14:12:28Z",
+  "updated": "2026-12-05T14:41:44Z",
   "current": "pilot"
 }
