@@ -108,6 +108,16 @@
       ],
       "activity": [
         {
+          "date": "2026-12-05T12:14:14Z",
+          "note": "GenD passed the synthetic A100 check. RealForensics passed a synthetic CPU check, and the conventional SVM fit succeeded on the reserved development clips. The final detector roster is still open.",
+          "task": "Verify detector artifacts and score contracts"
+        },
+        {
+          "date": "2026-12-05T12:14:14Z",
+          "note": "GenD produced a usable score by two seconds on all 40 reserved VCF clips in local paced replay. The independent trace review passed. Comparable GPU replay and calibrated warning evaluation are pending.",
+          "task": "Build and run the live-paced development pilot"
+        },
+        {
           "date": "2026-12-05T02:17:04Z",
           "note": "The VCF archive passed independent verification. It contains 160 paired source groups and 40 reserved development clips passed decoding and timestamp checks. The main paired cohort still needs sufficient independent groups and a donor analysis.",
           "task": "Confirm the dataset and its eligible groups"
@@ -293,6 +303,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-05T02:17:04Z",
+  "updated": "2026-12-05T12:14:14Z",
   "current": "pilot"
 }
