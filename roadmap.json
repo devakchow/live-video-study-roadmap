@@ -295,6 +295,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-07T19:57:18Z",
+          "note": "The four-condition quality analysis and a paired detector-rate comparison passed synthetic checks. Actual scoring awaits the applicable media and calibration approvals.",
+          "task": "Measure the effects of video quality and preprocessing"
+        },
+        {
           "date": "2026-12-07T19:28:39Z",
           "note": "The additional released VCF quality conditions are staged for decode verification. The comparison uses the same 80 held-out recordings across two resolution levels and two encoding tiers.",
           "task": "Measure the effects of video quality and preprocessing"
@@ -379,6 +384,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-07T19:28:39Z",
+  "updated": "2026-12-07T19:57:18Z",
   "current": "pilot"
 }
