@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-07T15:36:13Z",
+          "note": "Screened datasets with direct downloads or individual access requests. A paired webcam cohort with verified access and enough independent test groups is still required.",
+          "task": "Confirm the dataset and its eligible groups"
+        },
+        {
           "date": "2026-12-07T15:18:03Z",
           "note": "DeepSpeak v2 and v1.1 request forms were submitted. Dataset access and institutional agreement review are pending.",
           "task": "Confirm the dataset and its eligible groups"
@@ -338,6 +343,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-07T15:18:03Z",
+  "updated": "2026-12-07T15:36:13Z",
   "current": "pilot"
 }
