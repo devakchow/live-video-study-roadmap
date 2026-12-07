@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-07T16:11:47Z",
+          "note": "ScienceDB approved FAKES FOR ALL v2. Its metadata and archive index passed checksum checks. Cohort review is pending.",
+          "task": "Confirm the dataset and its eligible groups"
+        },
+        {
           "date": "2026-12-07T16:00:50Z",
           "note": "Independent review confirmed candidate MOZAIC crop pairs and found split overlap in MAVOS-DD. The main paired webcam cohort still needs verified independent groups and decoded timing.",
           "task": "Confirm the dataset and its eligible groups"
@@ -353,6 +358,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-07T16:00:50Z",
+  "updated": "2026-12-07T16:11:47Z",
   "current": "pilot"
 }
