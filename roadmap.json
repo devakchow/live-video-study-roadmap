@@ -295,6 +295,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-07T23:46:53Z",
+          "note": "VCF held-out replay is underway. Both full MAVOS-DD holdouts cleared independent review and are queued on Gilbreth. Their collectors wait for every replay partition.",
+          "task": "Run paired full-recording, prefix, and paced-replay evaluations"
+        },
+        {
           "date": "2026-12-07T23:36:28Z",
           "note": "The first held-out replays finished and the first trace passed independent verification. Automatic collection is queued for the baseline, quality and detector sampling comparisons. The native timing inspections also passed.",
           "task": "Run paired full-recording, prefix, and paced-replay evaluations"
@@ -404,6 +409,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-07T23:36:28Z",
+  "updated": "2026-12-07T23:46:53Z",
   "current": "pilot"
 }
