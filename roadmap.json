@@ -295,6 +295,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-07T20:15:36Z",
+          "note": "The genuine-video inventory is pinned to the publisher\u2019s file versions. The cluster accepted the transfer and decode checks and three additional detector calibration runs. Held-out scoring awaits independent approval of the fitted rules.",
+          "task": "Run paired full-recording, prefix, and paced-replay evaluations"
+        },
+        {
           "date": "2026-12-07T19:57:18Z",
           "note": "The four-condition quality analysis and a paired detector-rate comparison passed synthetic checks. Actual scoring awaits the applicable media and calibration approvals.",
           "task": "Measure the effects of video quality and preprocessing"
@@ -384,6 +389,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-07T19:57:18Z",
+  "updated": "2026-12-07T20:15:36Z",
   "current": "pilot"
 }
