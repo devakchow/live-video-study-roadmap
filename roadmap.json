@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-07T15:18:03Z",
+          "note": "DeepSpeak v2 and v1.1 request forms were submitted. Dataset access and institutional agreement review are pending.",
+          "task": "Confirm the dataset and its eligible groups"
+        },
+        {
           "date": "2026-12-07T15:16:26Z",
           "note": "The DeepSpeak v2 request form was submitted. Dataset access and institutional agreement review are pending.",
           "task": "Confirm the dataset and its eligible groups"
@@ -333,6 +338,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-07T15:16:26Z",
+  "updated": "2026-12-07T15:18:03Z",
   "current": "pilot"
 }
