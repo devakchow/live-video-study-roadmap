@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-07T16:44:15Z",
+          "note": "The audited VCF study cohort is staged. Its Linux fit and authentic calibration are queued, along with full VCD2 intake. DeepSpeak access remains pending.",
+          "task": "Confirm the dataset and its eligible groups"
+        },
+        {
           "date": "2026-12-07T16:11:47Z",
           "note": "ScienceDB approved FAKES FOR ALL v2. Its metadata and archive index passed checksum checks. Cohort review is pending.",
           "task": "Confirm the dataset and its eligible groups"
@@ -358,6 +363,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-07T16:11:47Z",
+  "updated": "2026-12-07T16:44:15Z",
   "current": "pilot"
 }
