@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-07T16:00:50Z",
+          "note": "Independent review confirmed candidate MOZAIC crop pairs and found split overlap in MAVOS-DD. The main paired webcam cohort still needs verified independent groups and decoded timing.",
+          "task": "Confirm the dataset and its eligible groups"
+        },
+        {
           "date": "2026-12-07T15:52:53Z",
           "note": "MAVOS-DD and MOZAIC metadata access was verified. FAKES FOR ALL and NVFAIR requests were submitted. The main paired webcam cohort still needs independent review.",
           "task": "Confirm the dataset and its eligible groups"
@@ -348,6 +353,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-07T15:52:53Z",
+  "updated": "2026-12-07T16:00:50Z",
   "current": "pilot"
 }
