@@ -295,6 +295,16 @@
       ],
       "activity": [
         {
+          "date": "2026-12-07T23:15:54Z",
+          "note": "The additional quality media passed every eligibility check. The controlled quality and detector frame-rate comparisons are queued under the frozen rules.",
+          "task": "Measure the effects of video quality and preprocessing"
+        },
+        {
+          "date": "2026-12-07T23:15:14Z",
+          "note": "Independent review reproduced and froze the three VCF warning rules. Held-out scoring is queued for all 800 clips, and all 838 VCD2 originals finished transferring.",
+          "task": "Run paired full-recording, prefix, and paced-replay evaluations"
+        },
+        {
           "date": "2026-12-07T20:15:36Z",
           "note": "The genuine-video inventory is pinned to the publisher\u2019s file versions. The cluster accepted the transfer and decode checks and three additional detector calibration runs. Held-out scoring awaits independent approval of the fitted rules.",
           "task": "Run paired full-recording, prefix, and paced-replay evaluations"
@@ -389,6 +399,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-07T20:15:36Z",
+  "updated": "2026-12-07T23:15:54Z",
   "current": "pilot"
 }
