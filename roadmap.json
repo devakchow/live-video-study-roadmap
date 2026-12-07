@@ -295,6 +295,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-07T23:36:28Z",
+          "note": "The first held-out replays finished and the first trace passed independent verification. Automatic collection is queued for the baseline, quality and detector sampling comparisons. The native timing inspections also passed.",
+          "task": "Run paired full-recording, prefix, and paced-replay evaluations"
+        },
+        {
           "date": "2026-12-07T23:15:54Z",
           "note": "The additional quality media passed every eligibility check. The controlled quality and detector frame-rate comparisons are queued under the frozen rules.",
           "task": "Measure the effects of video quality and preprocessing"
@@ -399,6 +404,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-07T23:15:54Z",
+  "updated": "2026-12-07T23:36:28Z",
   "current": "pilot"
 }
