@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-07T18:20:15Z",
+          "note": "All 2,023 MOZAIC test pairs passed decoded timing checks. VCF and MOZAIC calibration are queued. Both DeepSpeak requests await author review.",
+          "task": "Confirm the dataset and its eligible groups"
+        },
+        {
           "date": "2026-12-07T16:44:15Z",
           "note": "The audited VCF study cohort is staged. Its Linux fit and authentic calibration are queued, along with full VCD2 intake. DeepSpeak access remains pending.",
           "task": "Confirm the dataset and its eligible groups"
@@ -363,6 +368,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-07T16:44:15Z",
+  "updated": "2026-12-07T18:20:15Z",
   "current": "pilot"
 }
