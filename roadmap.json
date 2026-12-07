@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-07T19:04:42Z",
+          "note": "The full MAVOS-DD study roster passed the decoded media audit. An independent check found 1,697 pairs with matching timelines through five seconds. Verification of archived media on Gilbreth and the genuine VCD2 audit are queued. DeepSpeak access remains pending.",
+          "task": "Confirm the dataset and its eligible groups"
+        },
+        {
           "date": "2026-12-07T18:20:15Z",
           "note": "All 2,023 MOZAIC test pairs passed decoded timing checks. VCF and MOZAIC calibration are queued. Both DeepSpeak requests await author review.",
           "task": "Confirm the dataset and its eligible groups"
@@ -288,7 +293,13 @@
           "check": "Retain failed and late attempts in the run manifest and distinguish those outcomes from a valid non-alert."
         }
       ],
-      "activity": []
+      "activity": [
+        {
+          "date": "2026-12-07T19:28:39Z",
+          "note": "The additional released VCF quality conditions are staged for decode verification. The comparison uses the same 80 held-out recordings across two resolution levels and two encoding tiers.",
+          "task": "Measure the effects of video quality and preprocessing"
+        }
+      ]
     },
     {
       "id": "analyze",
@@ -368,6 +379,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-07T18:20:15Z",
+  "updated": "2026-12-07T19:28:39Z",
   "current": "pilot"
 }
