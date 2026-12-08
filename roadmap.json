@@ -328,6 +328,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T14:38:08Z",
+          "note": "The VCF sampling-rate collector and timing checks finished. The independent recount of two-second detection and false-alert counts is queued.",
+          "task": "Run the VCF quality and detector-sampling comparisons"
+        },
+        {
           "date": "2026-12-08T14:28:22Z",
           "note": "All 36 VCF detector sampling-rate scoring tasks finished and matched the frozen roster. The collector and follow-up checks are queued.",
           "task": "Run the VCF quality and detector-sampling comparisons"
@@ -696,6 +701,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T14:28:22Z",
+  "updated": "2026-12-08T14:38:08Z",
   "current": "evaluate"
 }
