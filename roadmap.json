@@ -280,7 +280,7 @@
           "id": "paired-eval",
           "title": "Run VCF paired full-recording, prefix, and paced-replay evaluations",
           "owner": "Research team",
-          "state": "active",
+          "state": "done",
           "check": "Compare all three detectors on the frozen 800-clip VCF holdout. Verify every model\u2013shard output before reporting results."
         },
         {
@@ -294,7 +294,7 @@
           "id": "mavos-eval",
           "title": "Run the MAVOS-DD native and recalibrated comparisons",
           "owner": "Research team",
-          "state": "queued",
+          "state": "active",
           "check": "Keep the strict threshold transfer and same-release recalibration cohorts and their results distinct."
         },
         {
@@ -322,11 +322,26 @@
           "id": "reconcile",
           "title": "Reconcile the other-dataset holdouts and audit incomplete outputs",
           "owner": "Research team",
-          "state": "queued",
+          "state": "active",
           "check": "Retain failed and late attempts in the run manifest and distinguish those outcomes from a valid non-alert."
         }
       ],
       "activity": [
+        {
+          "date": "2026-12-08T12:41:35Z",
+          "note": "VCF baseline scoring and collection finished. All results were reconciled across the 800 held-out clips, and the aggregate was verified and preserved.",
+          "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
+        },
+        {
+          "date": "2026-12-08T12:41:35Z",
+          "note": "Scoring for the recalibrated MAVOS-DD comparison has started on Gilbreth. The native comparison remains queued.",
+          "task": "Run the MAVOS-DD native and recalibrated comparisons"
+        },
+        {
+          "date": "2026-12-08T12:41:35Z",
+          "note": "The first verified result aggregate is archived. The detailed timing checks and the remaining dataset collections are still in progress.",
+          "task": "Reconcile the other-dataset holdouts and audit incomplete outputs"
+        },
         {
           "date": "2026-12-08T12:12:00Z",
           "note": "All 36 VCF baseline scoring tasks finished and their output files passed integrity checks. The original collector is queued to reconcile the results.",
@@ -636,6 +651,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T12:12:00Z",
+  "updated": "2026-12-08T12:41:35Z",
   "current": "evaluate"
 }
