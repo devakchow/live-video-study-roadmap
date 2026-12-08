@@ -274,20 +274,20 @@
       "title": "Run held-out evaluations on other datasets",
       "summary": "Run VCF, MAVOS-DD, VCD2, and MOZAIC on Gilbreth under their own dataset and calibration checks.",
       "writing": "Record each frozen configuration, cohort and outcome denominator for Methods and Results.",
-      "state": "queued",
+      "state": "active",
       "tasks": [
         {
           "id": "paired-eval",
           "title": "Run VCF paired full-recording, prefix, and paced-replay evaluations",
           "owner": "Research team",
-          "state": "queued",
+          "state": "active",
           "check": "Compare all three detectors on the frozen 800-clip VCF holdout. Verify every model\u2013shard output before reporting results."
         },
         {
           "id": "quality-eval",
           "title": "Run the VCF quality and detector-sampling comparisons",
           "owner": "Research team",
-          "state": "queued",
+          "state": "active",
           "check": "Compare frozen quality conditions and sampling rates on matched VCF clips. Retain score failures and deadlines."
         },
         {
@@ -327,6 +327,16 @@
         }
       ],
       "activity": [
+        {
+          "date": "2026-12-08T11:40:10Z",
+          "note": "Gilbreth reports 29 of 36 VCF baseline tasks complete, with four running and three queued. The collector is waiting for the complete run.",
+          "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
+        },
+        {
+          "date": "2026-12-08T11:40:10Z",
+          "note": "Five VCF image-quality tasks are running on Gilbreth. The remaining image-quality and detector-sampling tasks are queued.",
+          "task": "Run the VCF quality and detector-sampling comparisons"
+        },
         {
           "date": "2026-12-08T03:06:41Z",
           "note": "Gilbreth verified the checks that will match warning counts and eligible recordings back to the evaluation tables. Those checks await completed evaluations.",
@@ -606,6 +616,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T03:06:41Z",
+  "updated": "2026-12-08T11:40:10Z",
   "current": "evaluate"
 }
