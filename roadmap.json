@@ -328,6 +328,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T16:01:08Z",
+          "note": "Gilbreth completed 23 of 45 recalibrated tasks and 4 of 54 strict native-clock tasks. Both comparisons are still scoring.",
+          "task": "Run the MAVOS-DD native and recalibrated comparisons"
+        },
+        {
           "date": "2026-12-08T15:28:40Z",
           "note": "Verified two-second warnings and score coverage on the same clips in offline and paced replay. The comparison distinguishes missing scores from timely scores that did not produce a warning.",
           "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
@@ -721,6 +726,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T15:28:40Z",
+  "updated": "2026-12-08T16:01:08Z",
   "current": "evaluate"
 }
