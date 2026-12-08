@@ -328,6 +328,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T02:04:34Z",
+          "note": "The timing analysis passed a compatibility check on original production traces. Held-out timing estimates still await the complete collectors.",
+          "task": "Reconcile the other-dataset holdouts and audit incomplete outputs"
+        },
+        {
           "date": "2026-12-08T01:58:14Z",
           "note": "The tested timing tools can separate frame-arrival time from scoring and local warning emission once the original held-out traces are verified. The collectors are still queued.",
           "task": "Reconcile the other-dataset holdouts and audit incomplete outputs"
@@ -586,6 +591,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T01:58:14Z",
+  "updated": "2026-12-08T02:04:34Z",
   "current": "evaluate"
 }
