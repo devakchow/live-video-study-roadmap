@@ -328,6 +328,16 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T00:59:33Z",
+          "note": "Gilbreth completed 24 of 36 VCF detector-and-shard jobs. All completed artifacts passed provenance checks, including the full GenD set. Collection waits for the full three-detector run.",
+          "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
+        },
+        {
+          "date": "2026-12-08T00:59:33Z",
+          "note": "Gilbreth checked 700 of 838 original VCD2 recordings. Inputs for the queued independent review passed verification.",
+          "task": "Audit VCD2 timing and evaluate genuine-video false alerts"
+        },
+        {
           "date": "2026-12-08T00:44:20Z",
           "note": "Gilbreth completed 20 of 36 VCF detector-and-shard jobs. All 20 passed their artifact provenance checks. Collection waits for the full run.",
           "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
@@ -541,6 +551,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T00:44:20Z",
+  "updated": "2026-12-08T00:59:33Z",
   "current": "evaluate"
 }
