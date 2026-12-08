@@ -328,6 +328,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T14:28:22Z",
+          "note": "All 36 VCF detector sampling-rate scoring tasks finished and matched the frozen roster. The collector and follow-up checks are queued.",
+          "task": "Run the VCF quality and detector-sampling comparisons"
+        },
+        {
           "date": "2026-12-08T14:20:22Z",
           "note": "Baseline and quality results are verified. Each remaining arm has a Gilbreth follow-up that checks its counts and timing after its archive is ready.",
           "task": "Reconcile the other-dataset holdouts and audit incomplete outputs"
@@ -691,6 +696,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T14:20:22Z",
+  "updated": "2026-12-08T14:28:22Z",
   "current": "evaluate"
 }
