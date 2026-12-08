@@ -328,6 +328,16 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T00:27:03Z",
+          "note": "Verified artifact provenance for all 16 completed VCF replay tasks. The full result collector waits for all 36.",
+          "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
+        },
+        {
+          "date": "2026-12-08T00:27:03Z",
+          "note": "VCD2 decoding checked 250 of 838 recordings. The three detector runtimes cleared preflight. False-alert replay awaits the independent raw-media review and threshold approval.",
+          "task": "Audit VCD2 timing and evaluate genuine-video false alerts"
+        },
+        {
           "date": "2026-12-08T00:19:53Z",
           "note": "Gilbreth reported 13 of 36 VCF held-out replay tasks complete and five running. The result collector waits for all 36.",
           "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
@@ -501,6 +511,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T00:19:53Z",
+  "updated": "2026-12-08T00:27:03Z",
   "current": "evaluate"
 }
