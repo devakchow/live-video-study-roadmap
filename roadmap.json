@@ -328,6 +328,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T12:12:00Z",
+          "note": "All 36 VCF baseline scoring tasks finished and their output files passed integrity checks. The original collector is queued to reconcile the results.",
+          "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
+        },
+        {
           "date": "2026-12-08T11:53:51Z",
           "note": "Gilbreth reports 34 of 36 VCF baseline tasks complete. The remaining two are running.",
           "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
@@ -631,6 +636,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T11:53:51Z",
+  "updated": "2026-12-08T12:12:00Z",
   "current": "evaluate"
 }
