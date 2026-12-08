@@ -322,11 +322,16 @@
           "id": "reconcile",
           "title": "Reconcile the other-dataset holdouts and audit incomplete outputs",
           "owner": "Research team",
-          "state": "pending",
+          "state": "queued",
           "check": "Retain failed and late attempts in the run manifest and distinguish those outcomes from a valid non-alert."
         }
       ],
       "activity": [
+        {
+          "date": "2026-12-08T02:44:23Z",
+          "note": "Result verification and warning-timing jobs are queued behind six original collectors. The supplied-crop evaluation still needs its independent calibration review before test scoring.",
+          "task": "Reconcile the other-dataset holdouts and audit incomplete outputs"
+        },
         {
           "date": "2026-12-08T02:04:34Z",
           "note": "The timing analysis passed a compatibility check on original production traces. Held-out timing estimates still await the complete collectors.",
@@ -591,6 +596,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T02:04:34Z",
+  "updated": "2026-12-08T02:44:23Z",
   "current": "evaluate"
 }
