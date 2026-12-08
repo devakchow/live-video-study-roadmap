@@ -328,6 +328,16 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T00:44:20Z",
+          "note": "Gilbreth completed 20 of 36 VCF detector-and-shard jobs. All 20 passed their artifact provenance checks. Collection waits for the full run.",
+          "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
+        },
+        {
+          "date": "2026-12-08T00:44:20Z",
+          "note": "Gilbreth checked 450 of 838 original VCD2 recordings. The independent media audit and threshold transfer review precede false-alert replay.",
+          "task": "Audit VCD2 timing and evaluate genuine-video false alerts"
+        },
+        {
           "date": "2026-12-08T00:40:40Z",
           "note": "Gilbreth independently verified all four planned development clips. Across the original check and two recovery pairs, the genuine and manipulated clips differed in native geometry and complete presentation timing. FAKES FOR ALL is excluded from native paired detector scoring.",
           "task": "Document the FAKES FOR ALL eligibility decision"
@@ -531,6 +541,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T00:40:40Z",
+  "updated": "2026-12-08T00:44:20Z",
   "current": "evaluate"
 }
