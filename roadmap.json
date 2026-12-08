@@ -328,6 +328,16 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T13:36:04Z",
+          "note": "The VCF baseline headline counts and measured warning timing passed independent checks. Reconciliation continues for the other evaluation arms.",
+          "task": "Reconcile the other-dataset holdouts and audit incomplete outputs"
+        },
+        {
+          "date": "2026-12-08T13:36:04Z",
+          "note": "All complementary VCF scoring tasks finished. The quality collector is queued, and detector sampling-rate jobs are still in progress.",
+          "task": "Run the VCF quality and detector-sampling comparisons"
+        },
+        {
           "date": "2026-12-08T12:41:35Z",
           "note": "VCF baseline scoring and collection finished. All results were reconciled across the 800 held-out clips, and the aggregate was verified and preserved.",
           "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
@@ -651,6 +661,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T12:41:35Z",
+  "updated": "2026-12-08T13:36:04Z",
   "current": "evaluate"
 }
