@@ -328,6 +328,21 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T11:53:51Z",
+          "note": "Gilbreth reports 34 of 36 VCF baseline tasks complete. The remaining two are running.",
+          "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
+        },
+        {
+          "date": "2026-12-08T11:53:51Z",
+          "note": "Six of 24 image-quality tasks have finished. Four more image-quality tasks and two detector-sampling tasks are running.",
+          "task": "Run the VCF quality and detector-sampling comparisons"
+        },
+        {
+          "date": "2026-12-08T11:53:19Z",
+          "note": "A missing software dependency stopped the MOZAIC fit. The repaired fit and its independent review are queued and reuse all nine completed validation runs.",
+          "task": "Verify MOZAIC calibration and run the supplied-crop holdout"
+        },
+        {
           "date": "2026-12-08T11:40:10Z",
           "note": "Gilbreth reports 29 of 36 VCF baseline tasks complete, with four running and three queued. The collector is waiting for the complete run.",
           "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
@@ -616,6 +631,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T11:40:10Z",
+  "updated": "2026-12-08T11:53:51Z",
   "current": "evaluate"
 }
