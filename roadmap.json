@@ -328,6 +328,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T13:56:48Z",
+          "note": "The within-release recut and strict native-clock holdouts are both running on Gilbreth. Their collectors wait for the full task matrices.",
+          "task": "Run the MAVOS-DD native and recalibrated comparisons"
+        },
+        {
           "date": "2026-12-08T13:49:55Z",
           "note": "The independent recount and timing verification are complete for the four VCF quality conditions. The separate detector sampling-rate run continues.",
           "task": "Run the VCF quality and detector-sampling comparisons"
@@ -681,6 +686,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T13:49:55Z",
+  "updated": "2026-12-08T13:56:48Z",
   "current": "evaluate"
 }
