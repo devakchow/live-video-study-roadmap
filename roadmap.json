@@ -328,6 +328,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T01:40:16Z",
+          "note": "The automated result archive passed a live Gilbreth check. Reconciliation remains pending until the original result collectors finish.",
+          "task": "Reconcile the other-dataset holdouts and audit incomplete outputs"
+        },
+        {
           "date": "2026-12-08T01:25:59Z",
           "note": "All 26 completed VCF replay jobs passed provenance verification. The remaining 10 are queued. The results collector waits for all 36.",
           "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
@@ -576,6 +581,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T01:25:59Z",
+  "updated": "2026-12-08T01:40:16Z",
   "current": "evaluate"
 }
