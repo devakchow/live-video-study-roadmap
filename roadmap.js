@@ -1,7 +1,7 @@
 "use strict";
 
 const states = {
-  pending: "To do", active: "In progress", waiting: "Upcoming",
+  pending: "To do", queued: "Queued", active: "In progress", waiting: "Upcoming",
   ready: "Ready to start", blocked: "Blocked", done: "Complete",
 };
 const dateOptions = { dateStyle: "medium", timeZone: "UTC" };

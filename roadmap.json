@@ -72,14 +72,14 @@
     },
     {
       "id": "pilot",
-      "title": "Build and pilot the evaluation",
-      "summary": "Confirm dataset access and detector compatibility. Test that the replay clock measures when warnings arrive.",
+      "title": "Pilot the DeepSpeak evaluation",
+      "summary": "DeepSpeak access approval and verification of eligible groups are required before the primary webcam pilot can begin.",
       "writing": "Draft the experimental setup and the diagram that explains where delay comes from.",
       "state": "blocked",
       "tasks": [
         {
           "id": "assets",
-          "title": "Confirm the dataset and its eligible groups",
+          "title": "Confirm DeepSpeak access and eligible groups",
           "owner": "Research team",
           "state": "blocked",
           "check": "Verify release rights, pairing, source and identity lineage, actual timestamps, and separate calibration and test groups."
@@ -108,54 +108,59 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T00:19:53Z",
+          "note": "Both DeepSpeak access requests still await review. The primary webcam pilot remains blocked on that access.",
+          "task": "Confirm DeepSpeak access and eligible groups"
+        },
+        {
           "date": "2026-12-07T19:04:42Z",
           "note": "The full MAVOS-DD study roster passed the decoded media audit. An independent check found 1,697 pairs with matching timelines through five seconds. Verification of archived media on Gilbreth and the genuine VCD2 audit are queued. DeepSpeak access remains pending.",
-          "task": "Confirm the dataset and its eligible groups"
+          "task": "Confirm DeepSpeak access and eligible groups"
         },
         {
           "date": "2026-12-07T18:20:15Z",
           "note": "All 2,023 MOZAIC test pairs passed decoded timing checks. VCF and MOZAIC calibration are queued. Both DeepSpeak requests await author review.",
-          "task": "Confirm the dataset and its eligible groups"
+          "task": "Confirm DeepSpeak access and eligible groups"
         },
         {
           "date": "2026-12-07T16:44:15Z",
           "note": "The audited VCF study cohort is staged. Its Linux fit and authentic calibration are queued, along with full VCD2 intake. DeepSpeak access remains pending.",
-          "task": "Confirm the dataset and its eligible groups"
+          "task": "Confirm DeepSpeak access and eligible groups"
         },
         {
           "date": "2026-12-07T16:11:47Z",
           "note": "ScienceDB approved FAKES FOR ALL v2. Its metadata and archive index passed checksum checks. Cohort review is pending.",
-          "task": "Confirm the dataset and its eligible groups"
+          "task": "Confirm DeepSpeak access and eligible groups"
         },
         {
           "date": "2026-12-07T16:00:50Z",
           "note": "Independent review confirmed candidate MOZAIC crop pairs and found split overlap in MAVOS-DD. The main paired webcam cohort still needs verified independent groups and decoded timing.",
-          "task": "Confirm the dataset and its eligible groups"
+          "task": "Confirm DeepSpeak access and eligible groups"
         },
         {
           "date": "2026-12-07T15:52:53Z",
           "note": "MAVOS-DD and MOZAIC metadata access was verified. FAKES FOR ALL and NVFAIR requests were submitted. The main paired webcam cohort still needs independent review.",
-          "task": "Confirm the dataset and its eligible groups"
+          "task": "Confirm DeepSpeak access and eligible groups"
         },
         {
           "date": "2026-12-07T15:36:13Z",
           "note": "Screened datasets with direct downloads or individual access requests. A paired webcam cohort with verified access and enough independent test groups is still required.",
-          "task": "Confirm the dataset and its eligible groups"
+          "task": "Confirm DeepSpeak access and eligible groups"
         },
         {
           "date": "2026-12-07T15:18:03Z",
           "note": "DeepSpeak v2 and v1.1 request forms were submitted. Dataset access and institutional agreement review are pending.",
-          "task": "Confirm the dataset and its eligible groups"
+          "task": "Confirm DeepSpeak access and eligible groups"
         },
         {
           "date": "2026-12-07T15:16:26Z",
           "note": "The DeepSpeak v2 request form was submitted. Dataset access and institutional agreement review are pending.",
-          "task": "Confirm the dataset and its eligible groups"
+          "task": "Confirm DeepSpeak access and eligible groups"
         },
         {
           "date": "2026-12-05T15:27:58Z",
           "note": "The VCF split and presentation times passed independent review. All 1,600 clips at the two audited quality settings cover the planned cutoffs. The main study still needs more independent recordings and verifiable source and donor grouping.",
-          "task": "Confirm the dataset and its eligible groups"
+          "task": "Confirm DeepSpeak access and eligible groups"
         },
         {
           "date": "2026-12-05T14:41:44Z",
@@ -190,17 +195,17 @@
         {
           "date": "2026-12-05T02:17:04Z",
           "note": "The VCF archive passed independent verification. It contains 160 paired source groups and 40 reserved development clips passed decoding and timestamp checks. The main paired cohort still needs sufficient independent groups and a donor analysis.",
-          "task": "Confirm the dataset and its eligible groups"
+          "task": "Confirm DeepSpeak access and eligible groups"
         },
         {
           "date": "2026-12-04T23:34:23Z",
           "note": "The VCF publisher supplied archive access and the download started. Archive integrity and paired source eligibility are pending. DeepSpeak access remains pending.",
-          "task": "Confirm the dataset and its eligible groups"
+          "task": "Confirm DeepSpeak access and eligible groups"
         },
         {
           "date": "2026-12-04T23:24:01Z",
           "note": "DeepSpeak remains the paired webcam cohort pending access. The alternatives review is complete and the public VCD2 genuine-video inventory was independently reconciled.",
-          "task": "Confirm the dataset and its eligible groups"
+          "task": "Confirm DeepSpeak access and eligible groups"
         },
         {
           "date": "2026-12-04T23:24:01Z",
@@ -250,12 +255,12 @@
         {
           "date": "2026-12-04T17:51:04Z",
           "note": "Dataset access paperwork is in progress. The pilot is waiting for approval.",
-          "task": "Confirm the dataset and its eligible groups"
+          "task": "Confirm DeepSpeak access and eligible groups"
         },
         {
           "date": "2026-12-04T16:55:00Z",
           "note": "Two independent checks confirmed the dataset inventory. Access and source lineage must clear before the pilot can begin.",
-          "task": "Confirm the dataset and its eligible groups"
+          "task": "Confirm DeepSpeak access and eligible groups"
         },
         {
           "date": "2026-12-04T16:55:00Z",
@@ -266,28 +271,56 @@
     },
     {
       "id": "evaluate",
-      "title": "Run the held-out study",
-      "summary": "Measure detection, false alarms, warning delay, and missing results using the same clips across methods.",
-      "writing": "Finalize Methods from the frozen configuration and prepare figure templates.",
-      "state": "waiting",
+      "title": "Run held-out evaluations on other datasets",
+      "summary": "Run VCF, MAVOS-DD, VCD2, and MOZAIC on Gilbreth under their own dataset and calibration checks.",
+      "writing": "Record each frozen configuration, cohort and outcome denominator for Methods and Results.",
+      "state": "active",
       "tasks": [
         {
           "id": "paired-eval",
-          "title": "Run paired full-recording, prefix, and paced-replay evaluations",
+          "title": "Run VCF paired full-recording, prefix, and paced-replay evaluations",
           "owner": "Research team",
-          "state": "pending",
-          "check": "Run the exact held-out group IDs in every model and condition, with unchanged settings and observed alert times."
+          "state": "active",
+          "check": "Compare all three detectors on the frozen 800-clip VCF holdout. Verify every model\u2013shard output before reporting results."
         },
         {
           "id": "quality-eval",
-          "title": "Measure the effects of video quality and preprocessing",
+          "title": "Run the VCF quality and detector-sampling comparisons",
           "owner": "Research team",
-          "state": "pending",
-          "check": "Apply compression, resizing, and frame-rate changes independently to matched inputs; track crop and score coverage."
+          "state": "queued",
+          "check": "Compare frozen quality conditions and sampling rates on matched VCF clips. Retain score failures and deadlines."
+        },
+        {
+          "id": "mavos-eval",
+          "title": "Run the MAVOS-DD native and recalibrated comparisons",
+          "owner": "Research team",
+          "state": "queued",
+          "check": "Keep the strict threshold transfer and same-release recalibration cohorts and their results distinct."
+        },
+        {
+          "id": "vcd2-eval",
+          "title": "Audit VCD2 timing and evaluate genuine-video false alerts",
+          "owner": "Research team",
+          "state": "active",
+          "check": "Verify the clocks of all 838 original recordings and approve each threshold transfer before measuring false alerts."
+        },
+        {
+          "id": "mozaic-eval",
+          "title": "Verify MOZAIC calibration and run the supplied-crop holdout",
+          "owner": "Research team",
+          "state": "queued",
+          "check": "Approve the calibration review and freeze the rules before scoring the 2,023 held-out pairs."
+        },
+        {
+          "id": "ffa-eligibility",
+          "title": "Document the FAKES FOR ALL eligibility decision",
+          "owner": "Research team",
+          "state": "queued",
+          "check": "Verify the final archive and document why the observed inputs are ineligible for native matched scoring."
         },
         {
           "id": "reconcile",
-          "title": "Reconcile every run and audit incomplete outputs",
+          "title": "Reconcile the other-dataset holdouts and audit incomplete outputs",
           "owner": "Research team",
           "state": "pending",
           "check": "Retain failed and late attempts in the run manifest and distinguish those outcomes from a valid non-alert."
@@ -295,51 +328,100 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T00:19:53Z",
+          "note": "Gilbreth reported 13 of 36 VCF held-out replay tasks complete and five running. The result collector waits for all 36.",
+          "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
+        },
+        {
+          "date": "2026-12-08T00:19:53Z",
+          "note": "Both full MAVOS-DD holdouts remain queued on Gilbreth after their independent threshold and runtime checks.",
+          "task": "Run the MAVOS-DD native and recalibrated comparisons"
+        },
+        {
+          "date": "2026-12-08T00:19:53Z",
+          "note": "Gilbreth is decoding all 838 original VCD2 recordings. False-alert replay follows independent verification of the clocks and transferred rules.",
+          "task": "Audit VCD2 timing and evaluate genuine-video false alerts"
+        },
+        {
+          "date": "2026-12-08T00:19:53Z",
+          "note": "MOZAIC calibration collection and independent review are queued. The supplied-crop holdout follows approval of all three rules.",
+          "task": "Verify MOZAIC calibration and run the supplied-crop holdout"
+        },
+        {
+          "date": "2026-12-08T00:19:53Z",
+          "note": "Both recovery pairs failed the native raster and full-timeline checks. The final archive transfer and Gilbreth replication are queued.",
+          "task": "Document the FAKES FOR ALL eligibility decision"
+        },
+        {
           "date": "2026-12-08T00:15:21Z",
           "note": "VCF held-out replay and VCD2 original-video decoding are running on Gilbreth. The MAVOS-DD holdouts are queued, and MOZAIC awaits its final validation and rule review.",
-          "task": "Run paired full-recording, prefix, and paced-replay evaluations"
+          "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
         },
         {
           "date": "2026-12-08T00:00:47Z",
           "note": "VCF held-out replays continue on Gilbreth. Guarded collection is ready for MOZAIC and VCD2 once their calibration and media checks clear. Both MAVOS-DD holdouts remain queued.",
-          "task": "Run paired full-recording, prefix, and paced-replay evaluations"
+          "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
         },
         {
           "date": "2026-12-07T23:46:53Z",
           "note": "VCF held-out replay is underway. Both full MAVOS-DD holdouts cleared independent review and are queued on Gilbreth. Their collectors wait for every replay partition.",
-          "task": "Run paired full-recording, prefix, and paced-replay evaluations"
+          "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
         },
         {
           "date": "2026-12-07T23:36:28Z",
           "note": "The first held-out replays finished and the first trace passed independent verification. Automatic collection is queued for the baseline, quality and detector sampling comparisons. The native timing inspections also passed.",
-          "task": "Run paired full-recording, prefix, and paced-replay evaluations"
+          "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
         },
         {
           "date": "2026-12-07T23:15:54Z",
           "note": "The additional quality media passed every eligibility check. The controlled quality and detector frame-rate comparisons are queued under the frozen rules.",
-          "task": "Measure the effects of video quality and preprocessing"
+          "task": "Run the VCF quality and detector-sampling comparisons"
         },
         {
           "date": "2026-12-07T23:15:14Z",
           "note": "Independent review reproduced and froze the three VCF warning rules. Held-out scoring is queued for all 800 clips, and all 838 VCD2 originals finished transferring.",
-          "task": "Run paired full-recording, prefix, and paced-replay evaluations"
+          "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
         },
         {
           "date": "2026-12-07T20:15:36Z",
           "note": "The genuine-video inventory is pinned to the publisher\u2019s file versions. The cluster accepted the transfer and decode checks and three additional detector calibration runs. Held-out scoring awaits independent approval of the fitted rules.",
-          "task": "Run paired full-recording, prefix, and paced-replay evaluations"
+          "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
         },
         {
           "date": "2026-12-07T19:57:18Z",
           "note": "The four-condition quality analysis and a paired detector-rate comparison passed synthetic checks. Actual scoring awaits the applicable media and calibration approvals.",
-          "task": "Measure the effects of video quality and preprocessing"
+          "task": "Run the VCF quality and detector-sampling comparisons"
         },
         {
           "date": "2026-12-07T19:28:39Z",
           "note": "The additional released VCF quality conditions are staged for decode verification. The comparison uses the same 80 held-out recordings across two resolution levels and two encoding tiers.",
-          "task": "Measure the effects of video quality and preprocessing"
+          "task": "Run the VCF quality and detector-sampling comparisons"
         }
       ]
+    },
+    {
+      "id": "deepspeak-evaluate",
+      "title": "Run the DeepSpeak held-out evaluation",
+      "summary": "The primary held-out comparison starts after the DeepSpeak pilot verifies the inputs and freezes the rules.",
+      "writing": "Prepare the primary-study cohort, settings, and timing evidence for Methods and Results.",
+      "state": "waiting",
+      "tasks": [
+        {
+          "id": "deepspeak-paired-eval",
+          "title": "Run the primary paired DeepSpeak comparison",
+          "owner": "Research team",
+          "state": "pending",
+          "check": "Use the same frozen DeepSpeak clips and settings across all detectors and replay modes."
+        },
+        {
+          "id": "deepspeak-reconcile",
+          "title": "Reconcile the complete DeepSpeak holdout",
+          "owner": "Research team",
+          "state": "pending",
+          "check": "Verify all authorized attempts and account for eligibility, missing scores, and late alerts at every deadline."
+        }
+      ],
+      "activity": []
     },
     {
       "id": "analyze",
@@ -419,6 +501,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T00:15:21Z",
-  "current": "pilot"
+  "updated": "2026-12-08T00:19:53Z",
+  "current": "evaluate"
 }
