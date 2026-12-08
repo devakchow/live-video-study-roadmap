@@ -328,6 +328,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T01:58:14Z",
+          "note": "The tested timing tools can separate frame-arrival time from scoring and local warning emission once the original held-out traces are verified. The collectors are still queued.",
+          "task": "Reconcile the other-dataset holdouts and audit incomplete outputs"
+        },
+        {
           "date": "2026-12-08T01:40:16Z",
           "note": "The automated result archive passed a live Gilbreth check. Reconciliation remains pending until the original result collectors finish.",
           "task": "Reconcile the other-dataset holdouts and audit incomplete outputs"
@@ -581,6 +586,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T01:40:16Z",
+  "updated": "2026-12-08T01:58:14Z",
   "current": "evaluate"
 }
