@@ -328,6 +328,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T03:06:41Z",
+          "note": "Gilbreth verified the checks that will match warning counts and eligible recordings back to the evaluation tables. Those checks await completed evaluations.",
+          "task": "Reconcile the other-dataset holdouts and audit incomplete outputs"
+        },
+        {
           "date": "2026-12-08T02:58:01Z",
           "note": "The held-out launch is prepared and checked on Gilbreth. Test scoring awaits the original calibration fit and independent review.",
           "task": "Verify MOZAIC calibration and run the supplied-crop holdout"
@@ -601,6 +606,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T02:58:01Z",
+  "updated": "2026-12-08T03:06:41Z",
   "current": "evaluate"
 }
