@@ -328,6 +328,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T02:58:01Z",
+          "note": "The held-out launch is prepared and checked on Gilbreth. Test scoring awaits the original calibration fit and independent review.",
+          "task": "Verify MOZAIC calibration and run the supplied-crop holdout"
+        },
+        {
           "date": "2026-12-08T02:44:23Z",
           "note": "Result verification and warning-timing jobs are queued behind six original collectors. The supplied-crop evaluation still needs its independent calibration review before test scoring.",
           "task": "Reconcile the other-dataset holdouts and audit incomplete outputs"
@@ -596,6 +601,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T02:44:23Z",
+  "updated": "2026-12-08T02:58:01Z",
   "current": "evaluate"
 }
