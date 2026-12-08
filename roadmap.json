@@ -328,6 +328,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T14:56:46Z",
+          "note": "Verified the VCF comparison and its calibration sensitivity. The sensitivity check tracks score crossings across refitted thresholds, using the same held-out recordings.",
+          "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
+        },
+        {
           "date": "2026-12-08T14:41:37Z",
           "note": "Both VCF quality and detector sampling-rate evaluations are verified. The paired recount confirmed two-second warnings, false alerts and score coverage, and timing checks passed.",
           "task": "Run the VCF quality and detector-sampling comparisons"
@@ -706,6 +711,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T14:41:37Z",
+  "updated": "2026-12-08T14:56:46Z",
   "current": "evaluate"
 }
