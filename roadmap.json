@@ -301,7 +301,7 @@
           "id": "vcd2-eval",
           "title": "Audit VCD2 timing and evaluate genuine-video false alerts",
           "owner": "Research team",
-          "state": "active",
+          "state": "queued",
           "check": "Verify the clocks of all 838 original recordings and approve each threshold transfer before measuring false alerts."
         },
         {
@@ -327,6 +327,21 @@
         }
       ],
       "activity": [
+        {
+          "date": "2026-12-08T01:18:52Z",
+          "note": "All 838 VCD2 originals passed the independent media audit. Gilbreth accepted all 24 guarded scoring tasks and the dependent collector for the genuine false-alert study.",
+          "task": "Audit VCD2 timing and evaluate genuine-video false alerts"
+        },
+        {
+          "date": "2026-12-08T01:16:19Z",
+          "note": "All 838 VCD2 originals passed the independent media audit. The reviewer approved all three thresholds for genuine-only replay. The guarded scoring jobs are being prepared.",
+          "task": "Audit VCD2 timing and evaluate genuine-video false alerts"
+        },
+        {
+          "date": "2026-12-08T01:16:19Z",
+          "note": "All nine MOZAIC validation jobs completed and their receipts were verified. Rule fitting and independent review are queued before held-out replay.",
+          "task": "Verify MOZAIC calibration and run the supplied-crop holdout"
+        },
         {
           "date": "2026-12-08T00:59:33Z",
           "note": "Gilbreth completed 24 of 36 VCF detector-and-shard jobs. All completed artifacts passed provenance checks, including the full GenD set. Collection waits for the full three-detector run.",
@@ -551,6 +566,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T00:59:33Z",
+  "updated": "2026-12-08T01:18:52Z",
   "current": "evaluate"
 }
