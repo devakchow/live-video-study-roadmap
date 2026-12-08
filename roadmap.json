@@ -287,7 +287,7 @@
           "id": "quality-eval",
           "title": "Run the VCF quality and detector-sampling comparisons",
           "owner": "Research team",
-          "state": "active",
+          "state": "done",
           "check": "Compare frozen quality conditions and sampling rates on matched VCF clips. Retain score failures and deadlines."
         },
         {
@@ -327,6 +327,11 @@
         }
       ],
       "activity": [
+        {
+          "date": "2026-12-08T14:41:37Z",
+          "note": "Both VCF quality and detector sampling-rate evaluations are verified. The paired recount confirmed two-second warnings, false alerts and score coverage, and timing checks passed.",
+          "task": "Run the VCF quality and detector-sampling comparisons"
+        },
         {
           "date": "2026-12-08T14:38:08Z",
           "note": "The VCF sampling-rate collector and timing checks finished. The independent recount of two-second detection and false-alert counts is queued.",
@@ -701,6 +706,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T14:38:08Z",
+  "updated": "2026-12-08T14:41:37Z",
   "current": "evaluate"
 }
