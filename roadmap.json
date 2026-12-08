@@ -274,13 +274,13 @@
       "title": "Run held-out evaluations on other datasets",
       "summary": "Run VCF, MAVOS-DD, VCD2, and MOZAIC on Gilbreth under their own dataset and calibration checks.",
       "writing": "Record each frozen configuration, cohort and outcome denominator for Methods and Results.",
-      "state": "active",
+      "state": "queued",
       "tasks": [
         {
           "id": "paired-eval",
           "title": "Run VCF paired full-recording, prefix, and paced-replay evaluations",
           "owner": "Research team",
-          "state": "active",
+          "state": "queued",
           "check": "Compare all three detectors on the frozen 800-clip VCF holdout. Verify every model\u2013shard output before reporting results."
         },
         {
@@ -308,7 +308,7 @@
           "id": "mozaic-eval",
           "title": "Verify MOZAIC calibration and run the supplied-crop holdout",
           "owner": "Research team",
-          "state": "active",
+          "state": "queued",
           "check": "Approve the calibration review and freeze the rules before scoring the 2,023 held-out pairs."
         },
         {
@@ -327,6 +327,16 @@
         }
       ],
       "activity": [
+        {
+          "date": "2026-12-08T01:25:59Z",
+          "note": "All 26 completed VCF replay jobs passed provenance verification. The remaining 10 are queued. The results collector waits for all 36.",
+          "task": "Run VCF paired full-recording, prefix, and paced-replay evaluations"
+        },
+        {
+          "date": "2026-12-08T01:25:59Z",
+          "note": "All nine MOZAIC validation jobs finished. The rule fit is waiting for Gilbreth scheduling, with independent review queued behind it.",
+          "task": "Verify MOZAIC calibration and run the supplied-crop holdout"
+        },
         {
           "date": "2026-12-08T01:18:52Z",
           "note": "All 838 VCD2 originals passed the independent media audit. Gilbreth accepted all 24 guarded scoring tasks and the dependent collector for the genuine false-alert study.",
@@ -566,6 +576,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T01:18:52Z",
+  "updated": "2026-12-08T01:25:59Z",
   "current": "evaluate"
 }
