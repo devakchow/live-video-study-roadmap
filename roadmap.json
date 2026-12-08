@@ -308,14 +308,14 @@
           "id": "mozaic-eval",
           "title": "Verify MOZAIC calibration and run the supplied-crop holdout",
           "owner": "Research team",
-          "state": "queued",
+          "state": "active",
           "check": "Approve the calibration review and freeze the rules before scoring the 2,023 held-out pairs."
         },
         {
           "id": "ffa-eligibility",
           "title": "Document the FAKES FOR ALL eligibility decision",
           "owner": "Research team",
-          "state": "queued",
+          "state": "done",
           "check": "Verify the final archive and document why the observed inputs are ineligible for native matched scoring."
         },
         {
@@ -327,6 +327,26 @@
         }
       ],
       "activity": [
+        {
+          "date": "2026-12-08T00:40:40Z",
+          "note": "Gilbreth independently verified all four planned development clips. Across the original check and two recovery pairs, the genuine and manipulated clips differed in native geometry and complete presentation timing. FAKES FOR ALL is excluded from native paired detector scoring.",
+          "task": "Document the FAKES FOR ALL eligibility decision"
+        },
+        {
+          "date": "2026-12-08T00:36:31Z",
+          "note": "All five parts of the final archive reached Gilbreth. The checksum-verified restore is queued, and the original independent audit now waits for that restore.",
+          "task": "Document the FAKES FOR ALL eligibility decision"
+        },
+        {
+          "date": "2026-12-08T00:34:28Z",
+          "note": "The final MOZAIC calibration shard is running. Eight completed shards passed their provenance checks. The held-out replay awaits the final shard and independent approval.",
+          "task": "Verify MOZAIC calibration and run the supplied-crop holdout"
+        },
+        {
+          "date": "2026-12-08T00:34:28Z",
+          "note": "The VCD2 decoder has checked 300 of the 838 original recordings. False-alert replay follows the independent media audit and rule review.",
+          "task": "Audit VCD2 timing and evaluate genuine-video false alerts"
+        },
         {
           "date": "2026-12-08T00:27:03Z",
           "note": "Verified artifact provenance for all 16 completed VCF replay tasks. The full result collector waits for all 36.",
@@ -511,6 +531,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T00:27:03Z",
+  "updated": "2026-12-08T00:40:40Z",
   "current": "evaluate"
 }
