@@ -328,6 +328,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T14:20:22Z",
+          "note": "Baseline and quality results are verified. Each remaining arm has a Gilbreth follow-up that checks its counts and timing after its archive is ready.",
+          "task": "Reconcile the other-dataset holdouts and audit incomplete outputs"
+        },
+        {
           "date": "2026-12-08T13:56:48Z",
           "note": "The within-release recut and strict native-clock holdouts are both running on Gilbreth. Their collectors wait for the full task matrices.",
           "task": "Run the MAVOS-DD native and recalibrated comparisons"
@@ -686,6 +691,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T13:56:48Z",
+  "updated": "2026-12-08T14:20:22Z",
   "current": "evaluate"
 }
