@@ -295,6 +295,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-08T00:15:21Z",
+          "note": "VCF held-out replay and VCD2 original-video decoding are running on Gilbreth. The MAVOS-DD holdouts are queued, and MOZAIC awaits its final validation and rule review.",
+          "task": "Run paired full-recording, prefix, and paced-replay evaluations"
+        },
+        {
           "date": "2026-12-08T00:00:47Z",
           "note": "VCF held-out replays continue on Gilbreth. Guarded collection is ready for MOZAIC and VCD2 once their calibration and media checks clear. Both MAVOS-DD holdouts remain queued.",
           "task": "Run paired full-recording, prefix, and paced-replay evaluations"
@@ -414,6 +419,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T00:00:47Z",
+  "updated": "2026-12-08T00:15:21Z",
   "current": "pilot"
 }
