@@ -301,7 +301,7 @@
           "id": "vcd2-eval",
           "title": "Audit VCD2 timing and evaluate genuine-video false alerts",
           "owner": "Research team",
-          "state": "queued",
+          "state": "active",
           "check": "Verify the clocks of all 838 original recordings and approve each threshold transfer before measuring false alerts."
         },
         {
@@ -327,6 +327,16 @@
         }
       ],
       "activity": [
+        {
+          "date": "2026-12-09T20:02:25Z",
+          "note": "All 45 recalibrated scoring tasks finished and their collector is queued. Strict native-clock scoring reached 50 of 54, with two tasks running and two waiting for array slots.",
+          "task": "Run the MAVOS-DD native and recalibrated comparisons"
+        },
+        {
+          "date": "2026-12-09T20:02:25Z",
+          "note": "All 24 genuine-video scoring tasks finished. The result collector is queued and independent verification follows.",
+          "task": "Audit VCD2 timing and evaluate genuine-video false alerts"
+        },
         {
           "date": "2026-12-08T17:54:22Z",
           "note": "Gilbreth completed 34 of 45 recalibrated tasks and 10 of 54 strict native-clock tasks. The remaining scoring tasks are queued.",
@@ -736,6 +746,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-08T17:54:22Z",
+  "updated": "2026-12-09T20:02:25Z",
   "current": "evaluate"
 }
