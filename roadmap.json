@@ -328,6 +328,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-09T22:48:23Z",
+          "note": "All strict and recalibrated MAVOS-DD scoring tasks finished successfully. Both result collectors are queued for scheduler priority, with independent verification to follow.",
+          "task": "Run the MAVOS-DD native and recalibrated comparisons"
+        },
+        {
           "date": "2026-12-09T21:36:14Z",
           "note": "Strict native-clock scoring reached 52 of 54, with the final two tasks running. The recalibrated scoring matrix is complete and its collector is queued.",
           "task": "Run the MAVOS-DD native and recalibrated comparisons"
@@ -751,6 +756,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-09T21:36:14Z",
+  "updated": "2026-12-09T22:48:23Z",
   "current": "evaluate"
 }
