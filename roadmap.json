@@ -340,6 +340,16 @@
       ],
       "activity": [
         {
+          "date": "2026-12-10T22:20:44Z",
+          "note": "The recalibrated holdout is verified and archived. The strict recount dependency was repaired and the new verification is queued on Gilbreth.",
+          "task": "Run the MAVOS-DD native and recalibrated comparisons"
+        },
+        {
+          "date": "2026-12-10T22:20:44Z",
+          "note": "Verified counts and rounded warning timing are archived. The repaired strict MAVOS-DD recount is queued.",
+          "task": "Reconcile the other-dataset holdouts and audit incomplete outputs"
+        },
+        {
           "date": "2026-12-10T22:11:59Z",
           "note": "Independently verified all 2,023 held-out pairs and archived the aggregate results.",
           "task": "Verify MOZAIC calibration and run the supplied-crop holdout"
@@ -808,6 +818,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-10T22:11:59Z",
+  "updated": "2026-12-10T22:20:44Z",
   "current": "evaluate"
 }
