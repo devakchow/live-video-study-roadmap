@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-10T23:12:16Z",
+          "note": "The Anvil checkpoint and failure-logging fixture is queued. Formal approval still depends on authorized labeled development clips.",
+          "task": "Verify detector artifacts and score contracts"
+        },
+        {
           "date": "2026-12-10T19:00:34Z",
           "note": "Independently verified the candidate access terms. Dataset selection waits for an authorized release and a paired manifest to check frame timing and participant groups.",
           "task": "Confirm DeepSpeak access and eligible groups"
@@ -331,6 +336,20 @@
           "check": "Freeze the disjoint source-file rosters, independently audit their counts, and exercise the timing and alert checks on generated fixtures. Real-footage intake has its own source and handling decision."
         },
         {
+          "id": "receiver-fixture",
+          "title": "Verify receiver warning timing over WebRTC",
+          "owner": "Research team",
+          "state": "done",
+          "check": "Carry generated frames over WebRTC and verify receiver-local arrival, processing and visible on-time and late warnings against an unmarked control."
+        },
+        {
+          "id": "holdout-figures",
+          "title": "Prepare reproducible figures from verified holdouts",
+          "owner": "Research team",
+          "state": "done",
+          "check": "Reproduce warning rates, false alerts, score coverage, conditional timing and detector ordering from the verified aggregate results."
+        },
+        {
           "id": "reconcile",
           "title": "Reconcile the other-dataset holdouts and audit incomplete outputs",
           "owner": "Research team",
@@ -339,6 +358,31 @@
         }
       ],
       "activity": [
+        {
+          "date": "2026-12-10T23:15:49Z",
+          "note": "Five vector figures independently reproduced from verified results, with the published timing disclosure limits preserved.",
+          "task": "Prepare reproducible figures from verified holdouts"
+        },
+        {
+          "date": "2026-12-10T23:13:37Z",
+          "note": "A separate metadata audit found 118 prospective two-second pairs in 20 recording blocks and defined a paired resizing test. The candidate pairs still need decoded timing and spatial verification.",
+          "task": "Document the FAKES FOR ALL eligibility decision"
+        },
+        {
+          "date": "2026-12-10T23:13:37Z",
+          "note": "The Anvil synthetic check passed. The provenance audit traced all 192 reserved pairs to source-video locators and donor file keys. The release still lacks donor-source references.",
+          "task": "Prepare the optional RTFS-10K transfer evaluation"
+        },
+        {
+          "date": "2026-12-10T23:12:16Z",
+          "note": "Independent runs verified generated-video WebRTC reception and visible on-time and late warning controls.",
+          "task": "Verify receiver warning timing over WebRTC"
+        },
+        {
+          "date": "2026-12-10T23:12:16Z",
+          "note": "Four vector figure proofs reproduce from verified aggregates. The additional VCF timing figure is in review.",
+          "task": "Prepare reproducible figures from verified holdouts"
+        },
         {
           "date": "2026-12-10T22:46:09Z",
           "note": "The optional comparison roster is frozen and the generated-video replay check passed on Anvil. Real-footage intake remains a separate check.",
@@ -823,6 +867,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-10T22:46:09Z",
+  "updated": "2026-12-10T23:15:49Z",
   "current": "evaluate"
 }
