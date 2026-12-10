@@ -301,14 +301,14 @@
           "id": "vcd2-eval",
           "title": "Audit VCD2 timing and evaluate genuine-video false alerts",
           "owner": "Research team",
-          "state": "active",
+          "state": "done",
           "check": "Verify the clocks of all 838 original recordings and approve each threshold transfer before measuring false alerts."
         },
         {
           "id": "mozaic-eval",
           "title": "Verify MOZAIC calibration and run the supplied-crop holdout",
           "owner": "Research team",
-          "state": "queued",
+          "state": "active",
           "check": "Approve the calibration review and freeze the rules before scoring the 2,023 held-out pairs."
         },
         {
@@ -327,6 +327,21 @@
         }
       ],
       "activity": [
+        {
+          "date": "2026-12-10T14:15:51Z",
+          "note": "Both scoring runs and collectors finished. The recalibrated run passed independent verification. The strict run passed archive, timing-count, and aggregate checks and still needs its independent trace recount.",
+          "task": "Run the MAVOS-DD native and recalibrated comparisons"
+        },
+        {
+          "date": "2026-12-10T14:15:51Z",
+          "note": "The genuine-video collector and independent result verification finished successfully.",
+          "task": "Audit VCD2 timing and evaluate genuine-video false alerts"
+        },
+        {
+          "date": "2026-12-10T14:15:51Z",
+          "note": "All 15 held-out scoring tasks finished successfully. The result collector is queued, followed by preservation and independent verification.",
+          "task": "Verify MOZAIC calibration and run the supplied-crop holdout"
+        },
         {
           "date": "2026-12-09T22:48:23Z",
           "note": "All strict and recalibrated MAVOS-DD scoring tasks finished successfully. Both result collectors are queued for scheduler priority, with independent verification to follow.",
@@ -756,6 +771,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-09T22:48:23Z",
+  "updated": "2026-12-10T14:15:51Z",
   "current": "evaluate"
 }
