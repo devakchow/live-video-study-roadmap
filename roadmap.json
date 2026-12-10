@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-10T19:00:34Z",
+          "note": "Independently verified the candidate access terms. Dataset selection waits for an authorized release and a paired manifest to check frame timing and participant groups.",
+          "task": "Confirm DeepSpeak access and eligible groups"
+        },
+        {
           "date": "2026-12-08T00:19:53Z",
           "note": "Both DeepSpeak access requests still await review. The primary webcam pilot remains blocked on that access.",
           "task": "Confirm DeepSpeak access and eligible groups"
@@ -771,6 +776,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-10T14:15:51Z",
+  "updated": "2026-12-10T19:00:34Z",
   "current": "evaluate"
 }
