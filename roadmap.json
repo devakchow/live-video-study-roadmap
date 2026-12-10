@@ -340,6 +340,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-10T22:46:09Z",
+          "note": "The optional comparison roster is frozen and the generated-video replay check passed on Anvil. Real-footage intake remains a separate check.",
+          "task": "Prepare the optional RTFS-10K transfer evaluation"
+        },
+        {
           "date": "2026-12-10T22:20:44Z",
           "note": "The recalibrated holdout is verified and archived. The strict recount dependency was repaired and the new verification is queued on Gilbreth.",
           "task": "Run the MAVOS-DD native and recalibrated comparisons"
@@ -818,6 +823,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-10T22:20:44Z",
+  "updated": "2026-12-10T22:46:09Z",
   "current": "evaluate"
 }
