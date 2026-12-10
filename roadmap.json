@@ -108,6 +108,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-10T23:26:10Z",
+          "note": "Both vision checkpoints passed local CPU fixtures. The selected cluster GPU fixture remains queued.",
+          "task": "Verify detector artifacts and score contracts"
+        },
+        {
           "date": "2026-12-10T23:12:16Z",
           "note": "The Anvil checkpoint and failure-logging fixture is queued. Formal approval still depends on authorized labeled development clips.",
           "task": "Verify detector artifacts and score contracts"
@@ -358,6 +363,21 @@
         }
       ],
       "activity": [
+        {
+          "date": "2026-12-10T23:26:10Z",
+          "note": "The conventional SVM scored generated frames received over WebRTC. Independent checks reproduced the visible warning timing and missing-face control.",
+          "task": "Verify receiver warning timing over WebRTC"
+        },
+        {
+          "date": "2026-12-10T23:26:10Z",
+          "note": "Added the exact numerical figure data and reproduced all five PDFs unchanged.",
+          "task": "Prepare reproducible figures from verified holdouts"
+        },
+        {
+          "date": "2026-12-10T23:26:10Z",
+          "note": "Verified the metadata-only candidate retrieval plan and the smallest development archive options. Member decode and matching remain separate checks.",
+          "task": "Document the FAKES FOR ALL eligibility decision"
+        },
         {
           "date": "2026-12-10T23:15:49Z",
           "note": "Five vector figures independently reproduced from verified results, with the published timing disclosure limits preserved.",
@@ -867,6 +887,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-10T23:15:49Z",
+  "updated": "2026-12-10T23:26:10Z",
   "current": "evaluate"
 }
