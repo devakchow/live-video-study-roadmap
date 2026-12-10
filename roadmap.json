@@ -313,7 +313,7 @@
           "id": "mozaic-eval",
           "title": "Verify MOZAIC calibration and run the supplied-crop holdout",
           "owner": "Research team",
-          "state": "active",
+          "state": "done",
           "check": "Approve the calibration review and freeze the rules before scoring the 2,023 held-out pairs."
         },
         {
@@ -339,6 +339,26 @@
         }
       ],
       "activity": [
+        {
+          "date": "2026-12-10T22:11:59Z",
+          "note": "Independently verified all 2,023 held-out pairs and archived the aggregate results.",
+          "task": "Verify MOZAIC calibration and run the supplied-crop holdout"
+        },
+        {
+          "date": "2026-12-10T22:11:59Z",
+          "note": "Independently verified the false-alert and score-availability tables for all 838 genuine recordings and archived the aggregate results.",
+          "task": "Audit VCD2 timing and evaluate genuine-video false alerts"
+        },
+        {
+          "date": "2026-12-10T22:11:59Z",
+          "note": "The recalibrated holdout is independently verified and archived. The separately collected strict holdout still needs an independent recount.",
+          "task": "Run the MAVOS-DD native and recalibrated comparisons"
+        },
+        {
+          "date": "2026-12-10T22:11:59Z",
+          "note": "Verified aggregate results are archived for VCF, MAVOS-DD recalibrated, MOZAIC, and VCD2. Strict MAVOS-DD verification remains open.",
+          "task": "Reconcile the other-dataset holdouts and audit incomplete outputs"
+        },
         {
           "date": "2026-12-10T19:32:51Z",
           "note": "The optional RTFS-10K evaluation roster is frozen and independently checked, and the generated timing and alert fixtures passed locally. Real-footage scoring requires a source-use and handling decision.",
@@ -788,6 +808,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-10T19:32:51Z",
+  "updated": "2026-12-10T22:11:59Z",
   "current": "evaluate"
 }
