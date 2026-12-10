@@ -324,6 +324,13 @@
           "check": "Verify the final archive and document why the observed inputs are ineligible for native matched scoring."
         },
         {
+          "id": "rtfs-prep",
+          "title": "Prepare the optional RTFS-10K transfer evaluation",
+          "owner": "Research team",
+          "state": "done",
+          "check": "Freeze the disjoint source-file rosters, independently audit their counts, and exercise the timing and alert checks on generated fixtures. Real-footage intake has its own source and handling decision."
+        },
+        {
           "id": "reconcile",
           "title": "Reconcile the other-dataset holdouts and audit incomplete outputs",
           "owner": "Research team",
@@ -332,6 +339,11 @@
         }
       ],
       "activity": [
+        {
+          "date": "2026-12-10T19:32:51Z",
+          "note": "The optional RTFS-10K evaluation roster is frozen and independently checked, and the generated timing and alert fixtures passed locally. Real-footage scoring requires a source-use and handling decision.",
+          "task": "Prepare the optional RTFS-10K transfer evaluation"
+        },
         {
           "date": "2026-12-10T14:15:51Z",
           "note": "Both scoring runs and collectors finished. The recalibrated run passed independent verification. The strict run passed archive, timing-count, and aggregate checks and still needs its independent trace recount.",
@@ -776,6 +788,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-10T19:00:34Z",
+  "updated": "2026-12-10T19:32:51Z",
   "current": "evaluate"
 }
