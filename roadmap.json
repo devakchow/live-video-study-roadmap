@@ -294,7 +294,7 @@
       "title": "Run held-out evaluations on other datasets",
       "summary": "Run VCF, MAVOS-DD, VCD2, and MOZAIC on Gilbreth under their own dataset and calibration checks.",
       "writing": "Record each frozen configuration, cohort and outcome denominator for Methods and Results.",
-      "state": "queued",
+      "state": "active",
       "tasks": [
         {
           "id": "paired-eval",
@@ -346,6 +346,13 @@
           "check": "Freeze the disjoint source-file rosters, independently audit their counts, and exercise the timing and alert checks on generated fixtures. Real-footage intake has its own source and handling decision."
         },
         {
+          "id": "ffa-decoded",
+          "title": "Verify the FAKES FOR ALL short-window pairs",
+          "owner": "Research team",
+          "state": "active",
+          "check": "Verify approved archive contents, decoded frame clocks and a shared visible crop before the paired resize evaluation."
+        },
+        {
           "id": "fmfcc-intake",
           "title": "Qualify the FMFCC-V clean long archive",
           "owner": "Research team",
@@ -375,6 +382,11 @@
         }
       ],
       "activity": [
+        {
+          "date": "2026-12-11T01:19:14Z",
+          "note": "Verified publisher sizes and checksums for the 79 required archives and staged the Gilbreth intake. Independent development controls verified the timestamp and crop checks. Held-out qualification remains open.",
+          "task": "Verify the FAKES FOR ALL short-window pairs"
+        },
         {
           "date": "2026-12-11T00:56:53Z",
           "note": "The independent strict MAVOS-DD recount finished, and the authenticated numerical projection covers 3,671 clips. Both the strict transfer and recalibrated comparison are verified.",
@@ -919,6 +931,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-11T00:56:53Z",
+  "updated": "2026-12-11T01:19:14Z",
   "current": "evaluate"
 }
