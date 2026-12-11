@@ -383,6 +383,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-11T01:27:31Z",
+          "note": "Scheduled decoded verification of the frozen 118 pairs and 36 genuine calibration clips after the archives finish and pass integrity checks.",
+          "task": "Verify the FAKES FOR ALL short-window pairs"
+        },
+        {
           "date": "2026-12-11T01:19:14Z",
           "note": "Verified publisher sizes and checksums for the 79 required archives and staged the Gilbreth intake. Independent development controls verified the timestamp and crop checks. Held-out qualification remains open.",
           "task": "Verify the FAKES FOR ALL short-window pairs"
@@ -931,6 +936,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-11T01:19:14Z",
+  "updated": "2026-12-11T01:27:31Z",
   "current": "evaluate"
 }
