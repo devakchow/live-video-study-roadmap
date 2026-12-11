@@ -383,6 +383,11 @@
       ],
       "activity": [
         {
+          "date": "2026-12-11T01:34:38Z",
+          "note": "The reserved development pair matched all 60 two-second timestamps. Its shared crop remains unverified. Holdout transfer and qualification jobs are submitted.",
+          "task": "Verify the FAKES FOR ALL short-window pairs"
+        },
+        {
           "date": "2026-12-11T01:27:31Z",
           "note": "Scheduled decoded verification of the frozen 118 pairs and 36 genuine calibration clips after the archives finish and pass integrity checks.",
           "task": "Verify the FAKES FOR ALL short-window pairs"
@@ -936,6 +941,6 @@
       "activity": []
     }
   ],
-  "updated": "2026-12-11T01:27:31Z",
+  "updated": "2026-12-11T01:34:38Z",
   "current": "evaluate"
 }
